@@ -18,38 +18,49 @@ Diese App legt großen Wert auf den Schutz deiner Daten und deiner Privatsphäre
 Alle deine Daten werden standardmäßig ausschließlich lokal auf deinem Gerät gespeichert. Es findet keine Übertragung oder Speicherung auf externen Servern statt.
 ## Zukünftige iCloud-Synchronisation
  Eine Funktion zur Synchronisation deiner Daten über die iCloud ist in Planung, jedoch aktuell noch nicht verfügbar. Sobald diese Funktion implementiert wird, kannst du sie optional aktivieren, um deine Daten zwischen deinen Geräten zu synchronisieren. Die Übertragung erfolgt dann verschlüsselt und die Daten werden ausschließlich zur Synchronisation verwendet.
-3. Teilen-Funktion und URL-Abfrage
+## Teilen-Funktion und URL-Abfrage
  Wenn du über die Teilen-Funktion Artikel hinzufügst, wird die URL kurzzeitig abgefragt, um den Titel der Webseite zu ermitteln und dir eine bessere Nutzererfahrung zu bieten. Es werden keine weiteren Daten von der Webseite gespeichert oder übertragen.
-4. Keine Nutzerkonten Für die Nutzung der App ist keine Registrierung oder Erstellung eines Nutzerkontos erforderlich. Es findet keine Tracking- oder Analyseverfolgung statt.
-5. Datenschutz und Sicherheit Deine Daten bleiben dein Eigentum und werden nicht an Dritte weitergegeben oder verkauft. Die App verwendet keine Tracking-Tools, Werbung oder Analyse-SDKs.
+## Keine Nutzerkonten
+ Für die Nutzung der App ist keine Registrierung oder Erstellung eines Nutzerkontos erforderlich. Es findet keine Tracking- oder Analyseverfolgung statt.
+## Datenschutz und Sicherheit
+ Deine Daten bleiben dein Eigentum und werden nicht an Dritte weitergegeben oder verkauft. Die App verwendet keine Tracking-Tools, Werbung oder Analyse-SDKs.
 
 # Política de Privacidad - Español / Spanish
 Esta aplicación da gran importancia a la protección de tus datos y tu privacidad.
-1. Almacenamiento de Datos Todos tus datos se almacenan localmente en tu dispositivo por defecto. No se realiza ninguna transferencia ni almacenamiento en servidores externos.
-2. Sincronización futura con iCloud 
+## Almacenamiento de Datos
+ Todos tus datos se almacenan localmente en tu dispositivo por defecto. No se realiza ninguna transferencia ni almacenamiento en servidores externos.
+## Sincronización futura con iCloud 
 Está prevista una función para sincronizar tus datos a través de iCloud, pero aún no está disponible. Una vez implementada, podrás activarla opcionalmente para sincronizar tus datos entre tus dispositivos. Los datos transmitidos a iCloud estarán cifrados y se usarán exclusivamente para fines de sincronización.
-3. Función de compartir y consulta de URL 
+## Función de compartir y consulta de URL 
 Cuando añades artículos a través de la función de compartir, se consulta brevemente la URL para obtener el título de la página web y mejorar tu experiencia de usuario. No se almacenan ni transmiten otros datos del sitio web.
-4. Sin cuentas de usuario El uso de la aplicación no requiere registro ni creación de cuenta. No hay seguimiento ni análisis.
-5. Privacidad y seguridad Tus datos son de tu propiedad y no se comparten ni venden a terceros. La aplicación no utiliza herramientas de seguimiento, publicidad ni SDKs de análisis.
+## Sin cuentas de usuario
+ El uso de la aplicación no requiere registro ni creación de cuenta. No hay seguimiento ni análisis.
+## Privacidad y seguridad Tus datos son de tu propiedad y no se comparten ni venden a terceros. La aplicación no utiliza herramientas de seguimiento, publicidad ni SDKs de análisis.
 
 # Politique de confidentialité - Français / French
 Cette application accorde une grande importance à la protection de vos données et de votre vie privée.
-1. Stockage des données Toutes vos données sont stockées localement sur votre appareil par défaut. Aucune transmission ni sauvegarde sur des serveurs externes n’a lieu.
-2. Synchronisation future via iCloud 
+## Stockage des données
+ Toutes vos données sont stockées localement sur votre appareil par défaut. Aucune transmission ni sauvegarde sur des serveurs externes n’a lieu.
+## Synchronisation future via iCloud 
 Une fonctionnalité de synchronisation via iCloud est prévue, mais n’est pas encore disponible. Une fois mise en place, vous pourrez l’activer optionnellement pour synchroniser vos données entre vos appareils. Les données transmises à iCloud seront cryptées et utilisées uniquement à des fins de synchronisation.
-3. Fonction de partage et récupération d’URL
+## Fonction de partage et récupération d’URL
  Lorsque vous ajoutez des articles via la fonction de partage, l’URL est temporairement consultée pour récupérer le titre de la page web afin d’améliorer votre expérience utilisateur. Aucune autre donnée du site web n’est enregistrée ni transmise.
-4. Pas de comptes utilisateurs L’utilisation de l’application ne nécessite pas d’inscription ni de création de compte. Aucune collecte de données analytiques ou de suivi n’a lieu.
-5. Confidentialité et sécurité Vos données vous appartiennent et ne sont ni partagées ni vendues à des tiers. L’application n’utilise pas d’outils de suivi, de publicité ni de SDKs d’analyse.
+## Pas de comptes utilisateurs
+ L’utilisation de l’application ne nécessite pas d’inscription ni de création de compte. Aucune collecte de données analytiques ou de suivi n’a lieu.
+## Confidentialité et sécurité 
+Vos données vous appartiennent et ne sont ni partagées ni vendues à des tiers. L’application n’utilise pas d’outils de suivi, de publicité ni de SDKs d’analyse.
 
 # Política de Privacidade - Português / Portuguese
 Este aplicativo valoriza muito a proteção dos seus dados e da sua privacidade.
-1. Armazenamento de Dados Todos os seus dados são armazenados localmente no seu dispositivo por padrão. Não há transferência ou armazenamento em servidores externos.
-2. Sincronização futura via iCloud Está prevista uma função para sincronizar seus dados via iCloud, mas ainda não está disponível. Quando implementada, você poderá ativá-la opcionalmente para sincronizar seus dados entre seus dispositivos. Os dados transmitidos para o iCloud serão criptografados e usados exclusivamente para fins de sincronização.
-3. Função de Compartilhamento e Consulta de URL Ao adicionar itens via função de compartilhamento, a URL será consultada brevemente para obter o título da página da web, melhorando sua experiência. Nenhum outro dado do site será armazenado ou transmitido.
-4. Sem contas de usuário O uso do aplicativo não exige registro ou criação de conta. Não há rastreamento ou análise.
-5. Privacidade e Segurança Seus dados pertencem a você e não serão compartilhados ou vendidos a terceiros. O aplicativo não utiliza ferramentas de rastreamento, publicidade ou SDKs de análise.
+## Armazenamento de Dados 
+Todos os seus dados são armazenados localmente no seu dispositivo por padrão. Não há transferência ou armazenamento em servidores externos.
+## Sincronização futura via iCloud 
+Está prevista uma função para sincronizar seus dados via iCloud, mas ainda não está disponível. Quando implementada, você poderá ativá-la opcionalmente para sincronizar seus dados entre seus dispositivos. Os dados transmitidos para o iCloud serão criptografados e usados exclusivamente para fins de sincronização.
+## Função de Compartilhamento e Consulta de URL 
+Ao adicionar itens via função de compartilhamento, a URL será consultada brevemente para obter o título da página da web, melhorando sua experiência. Nenhum outro dado do site será armazenado ou transmitido.
+## Sem contas de usuário 
+O uso do aplicativo não exige registro ou criação de conta. Não há rastreamento ou análise.
+## Privacidade e Segurança Seus dados pertencem a você e não serão compartilhados ou vendidos a terceiros. O aplicativo não utiliza ferramentas de rastreamento, publicidade ou SDKs de análise.
 
 # 隐私政策 - 中国人 / Chinese
 本应用非常重视保护您的数据和隐私。
@@ -85,13 +96,16 @@ Este aplicativo valoriza muito a proteção dos seus dados e da sua privacidade.
 
 # Политика конфиденциальности - Русский / Russian
 Данное приложение уделяет большое внимание защите ваших данных и конфиденциальности.
-1. Хранение данных Все ваши данные по умолчанию хранятся локально на вашем устройстве. Передача или хранение данных на внешних серверах не производится.
-2. Будущая синхронизация через iCloud 
+## Хранение данных
+ Все ваши данные по умолчанию хранятся локально на вашем устройстве. Передача или хранение данных на внешних серверах не производится.
+## Будущая синхронизация через iCloud 
 Планируется функция синхронизации данных через iCloud, но она пока недоступна. После внедрения вы сможете опционально включить синхронизацию данных между вашими устройствами. Данные, передаваемые в iCloud, будут зашифрованы и использоваться исключительно для синхронизации.
-3. Функция совместного использования и получение URL При добавлении элементов через функцию совместного использования URL временно запрашивается для получения названия веб-страницы с целью улучшения пользовательского опыта. Другие данные с веб-сайта не сохраняются и не передаются.
-4. Отсутствие учетных записей пользователей 
+## Функция совместного использования и получение URL 
+При добавлении элементов через функцию совместного использования URL временно запрашивается для получения названия веб-страницы с целью улучшения пользовательского опыта.  Другие данные с веб-сайта не сохраняются и не передаются.
+## Отсутствие учетных записей пользователей 
 Для использования приложения не требуется регистрация или создание учетной записи. Отслеживание и аналитика не используются.
-5. Конфиденциальность и безопасность Ваши данные принадлежат вам и не будут переданы или проданы третьим лицам. Приложение не использует инструменты отслеживания, рекламу или SDK для аналитики.
+## Конфиденциальность и безопасность 
+Ваши данные принадлежат вам и не будут переданы или проданы третьим лицам. Приложение не использует инструменты отслеживания, рекламу или SDK для аналитики.
 
 
 # Gizlilik Politikası - Türkçe / Turkish
