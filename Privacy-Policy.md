@@ -1,4 +1,3 @@
-
 # Privacy Policy - English
 This app places great importance on protecting your data and privacy.
 ## Data Storage
