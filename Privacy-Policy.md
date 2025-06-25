@@ -1,25 +1,22 @@
 # Privacy Policy - English
 This app places great importance on protecting your data and privacy.
-1. Data Storage 
 
+## Data Storage 
 All your data is stored locally on your device by default. There is no transfer or storage on external servers.
-2. Future iCloud Synchronization
-
+## Future iCloud Synchronization
  A feature to sync your data via iCloud is planned but not yet available. Once implemented, you will be able to optionally enable it to sync your data across your devices. Any data transmitted to iCloud will be encrypted and used solely for synchronization purposes.
-3. Sharing Function and URL Fetching 
-
+## Sharing Function and URL Fetching 
 When you add items via the sharing function, the URL is briefly queried to retrieve the webpage title to enhance your user experience. No other data from the website is stored or transmitted.
-4. No User Accounts 
-
+## No User Accounts 
 Using the app does not require registration or creating a user account. There is no tracking or analytics.
-5. Privacy and Security 
-
+## Privacy and Security 
 Your data remains your property and will not be shared with or sold to third parties. The app does not use tracking tools, advertising, or analytics SDKs.
 
 # Datenschutzerklärung - Deutsch / German
 Diese App legt großen Wert auf den Schutz deiner Daten und deiner Privatsphäre.
-1. Speicherung von Daten Alle deine Daten werden standardmäßig ausschließlich lokal auf deinem Gerät gespeichert. Es findet keine Übertragung oder Speicherung auf externen Servern statt.
-2. Zukünftige iCloud-Synchronisation
+## Speicherung von Daten 
+Alle deine Daten werden standardmäßig ausschließlich lokal auf deinem Gerät gespeichert. Es findet keine Übertragung oder Speicherung auf externen Servern statt.
+## Zukünftige iCloud-Synchronisation
  Eine Funktion zur Synchronisation deiner Daten über die iCloud ist in Planung, jedoch aktuell noch nicht verfügbar. Sobald diese Funktion implementiert wird, kannst du sie optional aktivieren, um deine Daten zwischen deinen Geräten zu synchronisieren. Die Übertragung erfolgt dann verschlüsselt und die Daten werden ausschließlich zur Synchronisation verwendet.
 3. Teilen-Funktion und URL-Abfrage
  Wenn du über die Teilen-Funktion Artikel hinzufügst, wird die URL kurzzeitig abgefragt, um den Titel der Webseite zu ermitteln und dir eine bessere Nutzererfahrung zu bieten. Es werden keine weiteren Daten von der Webseite gespeichert oder übertragen.
