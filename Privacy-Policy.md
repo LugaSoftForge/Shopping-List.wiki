@@ -5,7 +5,7 @@ This app places great importance on protecting your data and privacy.
 ## Future iCloud Synchronization
  A feature to sync your data via iCloud is planned but not yet available. Once implemented, you will be able to optionally enable it to sync your data across your devices. Any data transmitted to iCloud will be encrypted and used solely for synchronization purposes.
 ## Sharing Function and URL Fetching
- When you add items via the sharing function, the URL is briefly queried to retrieve the webpage title to enhance your user experience. No other data from the website is stored or transmitted.
+When you add items via the sharing function, the app briefly accesses the provided URL to retrieve the page title, solely for display purposes and to improve your user experience. No other content from the website is accessed, stored, or transmitted.
 ## No User Accounts
  Using the app does not require registration or creating a user account. There is no tracking or analytics.
 ## Privacy and Security
