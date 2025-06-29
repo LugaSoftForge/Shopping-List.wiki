@@ -11,32 +11,6 @@ When you add items via the sharing function, the app briefly accesses the provid
 ## Privacy and Security
  Your data remains your property and will not be shared with or sold to third parties. The app does not use tracking tools, advertising, or analytics SDKs.
 
-# سياسة الخصوصية - Arabic / العربية
-
-تولي هذه التطبيق اهتمامًا كبيرًا بحماية بياناتك وخصوصيتك.
-
-## تخزين البيانات
-
-جميع بياناتك تُخزن بشكل افتراضي محليًا فقط على جهازك. لا يتم نقلها أو تخزينها على خوادم خارجية.
-
-## مزامنة iCloud المستقبلية
-
-هناك وظيفة لمزامنة بياناتك عبر iCloud قيد التخطيط، لكنها غير متوفرة حاليًا. بمجرد تنفيذ هذه الوظيفة، يمكنك تفعيلها اختياريًا لمزامنة بياناتك بين أجهزتك.  
-يتم النقل مشفرًا، وتُستخدم البيانات فقط لأغراض المزامنة.
-
-## خاصية المشاركة واستعلام عنوان URL
-
-عند إضافة مقالات عبر خاصية المشاركة، يتم استعلام عنوان URL مؤقتًا للحصول على عنوان الصفحة الإلكترونية وتقديم تجربة مستخدم أفضل.  
-لا يتم تخزين أو نقل أي بيانات أخرى من الموقع الإلكتروني.
-
-## عدم وجود حسابات مستخدمين
-
-لا يتطلب استخدام التطبيق التسجيل أو إنشاء حساب مستخدم. ولا يتم تتبع أو تحليل بيانات المستخدمين.
-
-## الخصوصية والأمان
-
-تبقى بياناتك ملكك الخاص ولا تُشارك مع طرف ثالث أو تُباع. التطبيق لا يستخدم أدوات تتبع، إعلانات، أو SDKs للتحليل.
-
 # Datenschutzerklärung - Deutsch / German
 Diese App legt großen Wert auf den Schutz deiner Daten und deiner Privatsphäre.
 ## Speicherung von Daten
@@ -167,4 +141,58 @@ Bu uygulama, verilerinizin ve gizliliğinizin korunmasına büyük önem verir.
  Uygulamayı kullanmak için kayıt veya kullanıcı hesabı oluşturmanız gerekmez. İzleme veya analiz yapılmaz.
 ## Gizlilik ve Güvenlik
  Verileriniz size aittir ve üçüncü taraflarla paylaşılmaz veya satılmaz. Uygulama izleme araçları, reklam veya analiz SDK’ları kullanmaz.
+
+# Kebijakan Privasi - Bahasa Indonesia / Indonesian
+
+Aplikasi ini sangat menjaga perlindungan data dan privasi Anda.
+
+## Penyimpanan Data
+
+Semua data Anda secara default hanya disimpan secara lokal di perangkat Anda. Tidak ada transfer atau penyimpanan di server eksternal.
+
+## Sinkronisasi iCloud yang Akan Datang
+
+Fitur untuk menyinkronkan data Anda melalui iCloud sedang direncanakan, namun saat ini belum tersedia. Setelah fitur ini diterapkan, Anda dapat mengaktifkannya secara opsional untuk menyinkronkan data di antara perangkat Anda.  
+Transfer akan dilakukan secara terenkripsi dan data hanya akan digunakan untuk sinkronisasi.
+
+## Fungsi Berbagi dan Permintaan URL
+
+Saat Anda menambahkan artikel melalui fungsi berbagi, URL akan diminta sementara untuk mendapatkan judul halaman web dan memberikan pengalaman pengguna yang lebih baik.  
+Tidak ada data lain dari situs web yang disimpan atau ditransfer.
+
+## Tidak Ada Akun Pengguna
+
+Penggunaan aplikasi tidak memerlukan pendaftaran atau pembuatan akun pengguna. Tidak ada pelacakan atau analisis pengguna.
+
+## Privasi dan Keamanan
+
+Data Anda tetap menjadi milik Anda dan tidak dibagikan atau dijual kepada pihak ketiga. Aplikasi tidak menggunakan alat pelacak, iklan, atau SDK analitik.
+
+
+# سياسة الخصوصية - Arabic / العربية
+
+تولي هذه التطبيق اهتمامًا كبيرًا بحماية بياناتك وخصوصيتك.
+
+## تخزين البيانات
+
+جميع بياناتك تُخزن بشكل افتراضي محليًا فقط على جهازك. لا يتم نقلها أو تخزينها على خوادم خارجية.
+
+## مزامنة iCloud المستقبلية
+
+هناك وظيفة لمزامنة بياناتك عبر iCloud قيد التخطيط، لكنها غير متوفرة حاليًا. بمجرد تنفيذ هذه الوظيفة، يمكنك تفعيلها اختياريًا لمزامنة بياناتك بين أجهزتك.  
+يتم النقل مشفرًا، وتُستخدم البيانات فقط لأغراض المزامنة.
+
+## خاصية المشاركة واستعلام عنوان URL
+
+عند إضافة مقالات عبر خاصية المشاركة، يتم استعلام عنوان URL مؤقتًا للحصول على عنوان الصفحة الإلكترونية وتقديم تجربة مستخدم أفضل.  
+لا يتم تخزين أو نقل أي بيانات أخرى من الموقع الإلكتروني.
+
+## عدم وجود حسابات مستخدمين
+
+لا يتطلب استخدام التطبيق التسجيل أو إنشاء حساب مستخدم. ولا يتم تتبع أو تحليل بيانات المستخدمين.
+
+## الخصوصية والأمان
+
+تبقى بياناتك ملكك الخاص ولا تُشارك مع طرف ثالث أو تُباع. التطبيق لا يستخدم أدوات تتبع، إعلانات، أو SDKs للتحليل.
+
 
