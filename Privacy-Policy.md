@@ -11,6 +11,32 @@ When you add items via the sharing function, the app briefly accesses the provid
 ## Privacy and Security
  Your data remains your property and will not be shared with or sold to third parties. The app does not use tracking tools, advertising, or analytics SDKs.
 
+# سياسة الخصوصية - Arabic / العربية
+
+تولي هذه التطبيق اهتمامًا كبيرًا بحماية بياناتك وخصوصيتك.
+
+## تخزين البيانات
+
+جميع بياناتك تُخزن بشكل افتراضي محليًا فقط على جهازك. لا يتم نقلها أو تخزينها على خوادم خارجية.
+
+## مزامنة iCloud المستقبلية
+
+هناك وظيفة لمزامنة بياناتك عبر iCloud قيد التخطيط، لكنها غير متوفرة حاليًا. بمجرد تنفيذ هذه الوظيفة، يمكنك تفعيلها اختياريًا لمزامنة بياناتك بين أجهزتك.  
+يتم النقل مشفرًا، وتُستخدم البيانات فقط لأغراض المزامنة.
+
+## خاصية المشاركة واستعلام عنوان URL
+
+عند إضافة مقالات عبر خاصية المشاركة، يتم استعلام عنوان URL مؤقتًا للحصول على عنوان الصفحة الإلكترونية وتقديم تجربة مستخدم أفضل.  
+لا يتم تخزين أو نقل أي بيانات أخرى من الموقع الإلكتروني.
+
+## عدم وجود حسابات مستخدمين
+
+لا يتطلب استخدام التطبيق التسجيل أو إنشاء حساب مستخدم. ولا يتم تتبع أو تحليل بيانات المستخدمين.
+
+## الخصوصية والأمان
+
+تبقى بياناتك ملكك الخاص ولا تُشارك مع طرف ثالث أو تُباع. التطبيق لا يستخدم أدوات تتبع، إعلانات، أو SDKs للتحليل.
+
 # Datenschutzerklärung - Deutsch / German
 Diese App legt großen Wert auf den Schutz deiner Daten und deiner Privatsphäre.
 ## Speicherung von Daten
